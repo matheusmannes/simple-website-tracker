@@ -1,0 +1,76 @@
+:root {
+    --brand: #635bff;
+    --ink: #172033;
+    --soft-bg: #f6f7fb;
+}
+
+body {
+    color: var(--ink);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.hero {
+    background:
+        radial-gradient(circle at 90% 10%, rgba(99, 91, 255, 0.2), transparent 35%),
+        linear-gradient(135deg, #f8f9ff, #ffffff);
+    padding: 7rem 0;
+}
+
+.eyebrow {
+    color: var(--brand);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.btn-brand {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: #5149df;
+    border-color: #5149df;
+    color: #fff;
+}
+
+.feature-card,
+.product-card {
+    border: 0;
+    box-shadow: 0 0.75rem 2rem rgba(23, 32, 51, 0.08);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.feature-card:hover,
+.product-card:hover {
+    box-shadow: 0 1rem 2.5rem rgba(23, 32, 51, 0.13);
+    transform: translateY(-4px);
+}
+
+.page-header {
+    background: var(--soft-bg);
+    padding: 5rem 0 4rem;
+}
+
+.product-icon {
+    align-items: center;
+    background: rgba(99, 91, 255, 0.12);
+    border-radius: 1rem;
+    color: var(--brand);
+    display: inline-flex;
+    font-size: 1.5rem;
+    height: 3.5rem;
+    justify-content: center;
+    width: 3.5rem;
+}
+
+footer {
+    border-top: 1px solid #e9ecf2;
+}
